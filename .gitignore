@@ -1,0 +1,25 @@
+# Environment variables
+.env
+
+# Python cache (IMPORTANT: covers nested folders too)
+__pycache__/
+**/__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+.venv/
+
+# Node / React
+node_modules/
+build/
+dist/
+
+# Ollama
+.ollama/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
